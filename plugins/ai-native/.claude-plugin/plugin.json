@@ -1,10 +1,10 @@
 {
   "name": "ai-native",
-  "description": "Interactive 90-day AI transformation plan builder. Guides through 3-week diagnostic sessions and produces worksheets + interactive HTML dashboard. Invoke with /ai-native:ai-native or mention \"90-day plan\", \"aim sprint\", \"план трансформации\".",
-  "version": "1.0.0",
+  "description": "AI-native organizations course skills. process-baseline: lecture 1 homework, company level, one weekly process and its numbers before, result page in ~/aim-process (/ai-native:process-baseline, «домашка лекции 1»). aim-sprint: 90-day transformation plan from the previous cohort (/ai-native:aim-sprint).",
+  "version": "1.1.0",
   "author": {
     "name": "Stepan Gershuni",
-    "email": "sg@cyber.fund"
+    "email": "hello@cybos.ai"
   },
   "homepage": "https://github.com/Gerstep/ai-native-plugin",
   "repository": "https://github.com/Gerstep/ai-native-plugin",
